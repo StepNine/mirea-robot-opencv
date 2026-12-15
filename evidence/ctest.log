@@ -1,0 +1,41 @@
+Starting >>> jetbot_lab
+Finished <<< jetbot_lab [0.23s]
+
+Summary: 1 package finished [0.30s]
+Starting >>> jetbot_lab
+UpdateCTestConfiguration  from :/tmp/jetbot-lab-1212/build/jetbot_lab/CTestConfiguration.ini
+Parse Config file:/tmp/jetbot-lab-1212/build/jetbot_lab/CTestConfiguration.ini
+   Site: lima-ros
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261212-0950 - Experimental
+UpdateCTestConfiguration  from :/tmp/jetbot-lab-1212/build/jetbot_lab/CTestConfiguration.ini
+Parse Config file:/tmp/jetbot-lab-1212/build/jetbot_lab/CTestConfiguration.ini
+Test project /tmp/jetbot-lab-1212/build/jetbot_lab
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: jetbot_camera_stop
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/tmp/jetbot-lab-1212/build/jetbot_lab/test_results/jetbot_lab/jetbot_camera_stop.xml" "--package-name" "jetbot_lab" "--generate-result-on-success" "--command" "/usr/bin/python3" "/Users/dima/Documents/Codex/2026-12-12/new-chat/work/jetbot/jetbot_lab/tests/test_stand.py"
+1: Working Directory: /tmp/jetbot-lab-1212/build/jetbot_lab
+1: Test timeout computed to be: 95
+1: -- run_test.py: invoking following command in '/tmp/jetbot-lab-1212/build/jetbot_lab':
+1:  - /usr/bin/python3 /Users/dima/Documents/Codex/2026-12-12/new-chat/work/jetbot/jetbot_lab/tests/test_stand.py
+1: simulation time 5.095 contact messages 0
+1: simulation time 5.11 contact messages 0
+1: -- run_test.py: return code 0
+1: -- run_test.py: generate result file '/tmp/jetbot-lab-1212/build/jetbot_lab/test_results/jetbot_lab/jetbot_camera_stop.xml' with successful test
+1/1 Test #1: jetbot_camera_stop ...............   Passed   18.79 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =  18.79 sec
+Finished <<< jetbot_lab [18.8s]
+
+Summary: 1 package finished [18.9s]
+Summary: 2 tests, 0 errors, 0 failures, 0 skipped

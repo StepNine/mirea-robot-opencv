@@ -1,0 +1,23 @@
+[INFO] [launch]: All log files can be found below /home/dima.guest/.ros/log/2026-12-12-04-52-57-486868-lima-ros-11087
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [11098]
+[INFO] [parameter_bridge-2]: process started with pid [11099]
+[INFO] [parameter_bridge-3]: process started with pid [11100]
+[INFO] [control.py-4]: process started with pid [11101]
+[parameter_bridge-2] [INFO] [1797069177.720657316] [camera_bridge]: Creating GZ->ROS Bridge: [/jetbot/rgb (gz.msgs.Image) -> /jetbot/rgb (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069177.724574089] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069177.725319010] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/camera_info (gz.msgs.CameraInfo) -> /jetbot/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069177.726500809] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/odom (gz.msgs.Odometry) -> /jetbot/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069177.727225647] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/jetbot/cmd_vel (geometry_msgs/msg/Twist) -> /jetbot/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069179.959217634] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [control.py-4]: sending signal 'SIGINT' to process[control.py-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797069210.552061496] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1797069210.552291831] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [gz-1]: process has finished cleanly [pid 11098]
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 11100]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 11099]
+[INFO] [control.py-4]: process has finished cleanly [pid 11101]

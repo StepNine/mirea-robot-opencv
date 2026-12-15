@@ -1,0 +1,38 @@
+{
+  "run": "final-bypass-3",
+  "route": "line",
+  "end_state": "BLOCKED",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      3.07,
+      "WAIT"
+    ],
+    [
+      4.335,
+      "AVOID"
+    ],
+    [
+      8.4,
+      "BLOCKED"
+    ]
+  ],
+  "end_s": 29.04,
+  "goal_error_m": 1.2455147718095925,
+  "cross_track_rmse_m": 0.22340185568813678,
+  "minimum_horizontal_gap_m": 0.22305344112154527,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.004681828318207002,
+  "yaw_mae_rad": 0.0016920356678894696,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 435,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.26085996978620735,
+  "final_xy": [
+    0.6421087392714241,
+    0.26085996978620735
+  ]
+}

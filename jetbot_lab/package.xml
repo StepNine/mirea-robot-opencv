@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>jetbot_lab</name><version>0.1.0</version><description>Waveshare JetBot RGB lab</description>
+  <maintainer email="maintainer@localhost.invalid">JetBot lab</maintainer><license>Unspecified</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>ros_gz_bridge</exec_depend><exec_depend>ros_gz_sim</exec_depend><exec_depend>rclpy</exec_depend>
+  <exec_depend>python3-scipy</exec_depend><exec_depend>cv_bridge</exec_depend><exec_depend>geometry_msgs</exec_depend><exec_depend>nav_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend><exec_depend>python3-jinja2</exec_depend><exec_depend>python3-opencv</exec_depend>
+  <test_depend>ament_cmake_test</test_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

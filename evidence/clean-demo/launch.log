@@ -1,0 +1,29 @@
+[INFO] [launch]: All log files can be found below /home/dima.guest/.ros/log/2026-12-12-04-59-57-691754-lima-ros-14078
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [14089]
+[INFO] [parameter_bridge-2]: process started with pid [14090]
+[INFO] [parameter_bridge-3]: process started with pid [14091]
+[INFO] [control.py-4]: process started with pid [14092]
+[parameter_bridge-3] [WARN] [1797069597.918334412] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[parameter_bridge-3] [WARN] [1797069597.918350246] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[parameter_bridge-2] [WARN] [1797069597.918582372] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[parameter_bridge-2] [WARN] [1797069597.918587830] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[parameter_bridge-3] [INFO] [1797069597.935680098] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797069597.936109225] [camera_bridge]: Creating GZ->ROS Bridge: [/jetbot/rgb (gz.msgs.Image) -> /jetbot/rgb (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069597.937186648] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/camera_info (gz.msgs.CameraInfo) -> /jetbot/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069597.939675330] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/odom (gz.msgs.Odometry) -> /jetbot/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069597.940506501] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/jetbot/cmd_vel (geometry_msgs/msg/Twist) -> /jetbot/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[control.py-4] [WARN] [1797069598.248626149] [rcl]: ROS_LOCALHOST_ONLY is deprecated but still honored if it is enabled. Use ROS_AUTOMATIC_DISCOVERY_RANGE and ROS_STATIC_PEERS instead.
+[control.py-4] [WARN] [1797069598.248638108] [rcl]: 'localhost_only' is enabled, 'automatic_discovery_range' and 'static_peers' will be ignored.
+[parameter_bridge-3] [INFO] [1797069600.325526547] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [control.py-4]: sending signal 'SIGINT' to process[control.py-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797069626.760520107] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1797069626.763245414] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 14091]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 14090]
+[INFO] [gz-1]: process has finished cleanly [pid 14089]
+[INFO] [control.py-4]: process has finished cleanly [pid 14092]

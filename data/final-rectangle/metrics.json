@@ -1,0 +1,30 @@
+{
+  "run": "final-rectangle",
+  "route": "rectangle",
+  "end_state": "GOAL",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      22.8,
+      "GOAL"
+    ]
+  ],
+  "end_s": 34.08,
+  "goal_error_m": 0.4064615001657303,
+  "cross_track_rmse_m": 0.25914283868179566,
+  "minimum_horizontal_gap_m": 11.538229270150305,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.31733928671140726,
+  "yaw_mae_rad": 0.42452036982740937,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 511,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.5063474952181277,
+  "final_xy": [
+    0.28336226639110373,
+    -0.29140483369819575
+  ]
+}

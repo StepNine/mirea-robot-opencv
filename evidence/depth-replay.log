@@ -1,0 +1,35 @@
+/tmp/jetbot-clean-1212/models/monodepth_fcn_mobilenet.onnx
+edb6c39bc50982d6c68dc104753cc58685b43a1f5340054dd65c8fc86b0a3ac4  models/monodepth_fcn_mobilenet.onnx
+{
+  "calibration_samples": 80,
+  "holdout_samples": 19,
+  "holdout_runs": [
+    "release-cross-1"
+  ],
+  "range_fit_m": [
+    0.17378021219820722,
+    1.0680499999999986
+  ],
+  "range_check_m": [
+    0.35154331760386215,
+    0.65
+  ],
+  "affine_a": -0.1670731299008873,
+  "affine_b": 0.2644228055932654,
+  "spearman_raw": 0.02456140350877193,
+  "geometry_mae_m": 0.0012738775778325063,
+  "affine_network_mae_m": 0.12118287928736486,
+  "min_estimates_mae_m": 0.12118287928736486,
+  "inference_ms_p50": 22.226672999750008,
+  "inference_ms_p95": 22.705267099718185,
+  "geometry_floor_mae_m": 0.00412631483012363,
+  "depth_shape": [
+    224,
+    224
+  ],
+  "detection_frames": 79,
+  "detection_tp": 46,
+  "detection_fp": 0,
+  "detection_fn": 1,
+  "median_iou_on_hits": 0.988391790157165
+}

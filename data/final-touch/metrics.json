@@ -1,0 +1,26 @@
+{
+  "run": "final-touch",
+  "route": "line",
+  "end_state": "TRACK",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ]
+  ],
+  "end_s": 2.005,
+  "goal_error_m": 1.1213131247683754,
+  "cross_track_rmse_m": 0.0001455823470902719,
+  "minimum_horizontal_gap_m": 0.0,
+  "contact_timestamps": 342,
+  "pose_xy_rmse_m": 0.0016520578858129887,
+  "yaw_mae_rad": 1.0509762979700764e-08,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 30,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 2.905550136369001e-09,
+  "final_xy": [
+    0.2586868752316246,
+    -2.905550136369001e-09
+  ]
+}

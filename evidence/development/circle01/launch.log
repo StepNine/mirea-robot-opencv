@@ -1,0 +1,26 @@
+[INFO] [launch]: All log files can be found below /home/dima.guest/.ros/log/2026-12-12-04-35-40-680439-lima-ros-2599
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [2642]
+[INFO] [parameter_bridge-2]: process started with pid [2643]
+[INFO] [control.py-3]: process started with pid [2644]
+[parameter_bridge-2] [INFO] [1797068140.936092238] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068140.937110855] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/rgb (gz.msgs.Image) -> /jetbot/rgb (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068140.938408929] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/camera_info (gz.msgs.CameraInfo) -> /jetbot/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068140.938851925] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/odom (gz.msgs.Odometry) -> /jetbot/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068140.939611962] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/jetbot/cmd_vel (geometry_msgs/msg/Twist) -> /jetbot/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068143.205312927] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [control.py-3]: sending signal 'SIGINT' to process[control.py-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-2] [INFO] [1797068177.079247200] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1797068177.084032567] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[control.py-3] Traceback (most recent call last):
+[control.py-3]   File "/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py", line 173, in <module>
+[control.py-3]     node.destroy_node()
+[control.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1968, in destroy_node
+[control.py-3]     self.__node.destroy_when_not_in_use()
+[control.py-3] KeyboardInterrupt
+[ERROR] [control.py-3]: process has died [pid 2644, exit code -2, cmd '/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py circle odom /tmp/jetbot-lab-1212/circle01 --ros-args --params-file /tmp/launch_params_1omuyadu'].
+[INFO] [gz-1]: process has finished cleanly [pid 2642]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 2643]

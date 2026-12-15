@@ -1,0 +1,7 @@
+Picked up _JAVA_OPTIONS: -Djava.awt.headless=false
+at line   278 of function scicos_simulate ( /Applications/scilab-2027.0.0.app/Contents/share/scilab/modules/scicos/macros/scicos_auto/scicos_simulate.sci line 302 )
+at line    62 of executed file /Users/dima/Documents/Codex/2026-12-12/new-chat/work/xcos-repeat/scilab/build_xcos.sce
+
+at block #0 ""
+unknown or erroneous block
+Undefined Function type

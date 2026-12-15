@@ -1,0 +1,16 @@
+
+Files:             bag_0.mcap
+Bag size:          3.0 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          30.303717277s
+Start:             Dec 12 2026 04:51:52.868332952 (1797069112.868332952)
+End:               Dec 12 2026 04:52:23.172050229 (1797069143.172050229)
+Messages:          8737
+Topic information: Topic: /clock | Type: rosgraph_msgs/msg/Clock | Count: 6600 | Serialization Format: cdr
+                   Topic: /jetbot/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 436 | Serialization Format: cdr
+                   Topic: /jetbot/cmd_vel | Type: geometry_msgs/msg/Twist | Count: 436 | Serialization Format: cdr
+                   Topic: /jetbot/odom | Type: nav_msgs/msg/Odometry | Count: 829 | Serialization Format: cdr
+                   Topic: /jetbot/rgb | Type: sensor_msgs/msg/Image | Count: 436 | Serialization Format: cdr
+Service:           0
+Service information: 

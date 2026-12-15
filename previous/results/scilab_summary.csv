@@ -1,0 +1,7 @@
+scenario,arrived,collision,min_clearance_m,time_s,infeasible_steps
+head_on,1,0,0.1711508508,12.6,0
+cross_accel,1,0,0.171889105,12.4,0
+static,1,0,0.1721095793,12.5,0
+multiple,1,0,0.2560045107,12.2,0
+empty,1,0,100,12.2,0
+unavoidable,0,1,-0.005958953242,0.03,1

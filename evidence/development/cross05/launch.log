@@ -1,0 +1,72 @@
+[INFO] [launch]: All log files can be found below /home/dima.guest/.ros/log/2026-12-12-04-35-40-259399-lima-ros-2562
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [2601]
+[INFO] [parameter_bridge-2]: process started with pid [2602]
+[INFO] [control.py-3]: process started with pid [2603]
+[parameter_bridge-2] [INFO] [1797068140.583969168] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068140.585168701] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/rgb (gz.msgs.Image) -> /jetbot/rgb (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068140.586831105] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/camera_info (gz.msgs.CameraInfo) -> /jetbot/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068140.587298560] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/odom (gz.msgs.Odometry) -> /jetbot/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068140.588199137] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/jetbot/cmd_vel (geometry_msgs/msg/Twist) -> /jetbot/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068142.943245924] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-2] [INFO] [1797068167.725017296] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [control.py-3]: sending signal 'SIGINT' to process[control.py-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[control.py-3] Traceback (most recent call last):
+[control.py-3]   File "/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py", line 171, in <module>
+[parameter_bridge-2] [INFO] [1797068167.730512946] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[control.py-3]     node.stop()
+[control.py-3]   File "/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py", line 89, in stop
+[control.py-3]     self.pub.publish(Twist())
+[control.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+[control.py-3]     self.__publisher.publish(msg)
+[control.py-3] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[control.py-3] Error in sys.excepthook:
+[control.py-3] Traceback (most recent call last):
+[control.py-3]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+[control.py-3]     return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+[control.py-3]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[control.py-3]   File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 66, in apport_excepthook
+[control.py-3]     import apport.report
+[control.py-3]   File "/usr/lib/python3/dist-packages/apport/__init__.py", line 7, in <module>
+[control.py-3]     from apport.packaging_impl import impl as packaging
+[control.py-3]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 33, in <module>
+[control.py-3]     impl = load_packaging_implementation()
+[control.py-3]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[control.py-3]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 28, in load_packaging_implementation
+[control.py-3]     f"apport.packaging_impl.{determine_packaging_implementation()}"
+[control.py-3]                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[control.py-3]   File "/usr/lib/python3/dist-packages/apport/packaging_impl/__init__.py", line 12, in determine_packaging_implementation
+[control.py-3]     info = platform.freedesktop_os_release()
+[control.py-3]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[control.py-3]   File "/usr/lib/python3.12/platform.py", line 1337, in freedesktop_os_release
+[control.py-3]     _os_release_cache = _parse_os_release(f)
+[control.py-3]                         ^^^^^^^^^^^^^^^^^^^^
+[control.py-3]   File "/usr/lib/python3.12/platform.py", line 1315, in _parse_os_release
+[control.py-3]     os_release_unescape = re.compile(r"\\([\\\$\"\'`])")
+[control.py-3]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[control.py-3]   File "/usr/lib/python3.12/re/__init__.py", line 228, in compile
+[control.py-3]     return _compile(pattern, flags)
+[control.py-3]            ^^^^^^^^^^^^^^^^^^^^^^^^
+[control.py-3]   File "/usr/lib/python3.12/re/__init__.py", line 308, in _compile
+[control.py-3]     if flags & DEBUG:
+[control.py-3]        ~~~~~~^~~~~~~
+[control.py-3]   File "/usr/lib/python3.12/enum.py", line 1562, in __and__
+[control.py-3]     def __and__(self, other):
+[control.py-3] 
+[control.py-3] KeyboardInterrupt
+[control.py-3] 
+[control.py-3] Original exception was:
+[control.py-3] Traceback (most recent call last):
+[control.py-3]   File "/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py", line 171, in <module>
+[control.py-3]     node.stop()
+[control.py-3]   File "/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py", line 89, in stop
+[control.py-3]     self.pub.publish(Twist())
+[control.py-3]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+[control.py-3]     self.__publisher.publish(msg)
+[control.py-3] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [gz-1]: process has finished cleanly [pid 2601]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 2602]
+[ERROR] [control.py-3]: process has died [pid 2603, exit code 1, cmd '/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py line markers /tmp/jetbot-lab-1212/cross05 --ros-args --params-file /tmp/launch_params_m61bot1f'].

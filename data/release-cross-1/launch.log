@@ -1,0 +1,41 @@
+[INFO] [launch]: All log files can be found below /home/dima.guest/.ros/log/2026-12-12-04-51-49-854089-lima-ros-10315
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [10347]
+[INFO] [parameter_bridge-2]: process started with pid [10348]
+[INFO] [parameter_bridge-3]: process started with pid [10349]
+[INFO] [control.py-4]: process started with pid [10350]
+[parameter_bridge-3] [INFO] [1797069110.113099665] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069110.116195766] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/camera_info (gz.msgs.CameraInfo) -> /jetbot/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069110.117668275] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/odom (gz.msgs.Odometry) -> /jetbot/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797069110.120050831] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/jetbot/cmd_vel (geometry_msgs/msg/Twist) -> /jetbot/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797069110.120942044] [camera_bridge]: Creating GZ->ROS Bridge: [/jetbot/rgb (gz.msgs.Image) -> /jetbot/rgb (sensor_msgs/msg/Image)] (Lazy 0)
+[WARN] [ros2bag]: Positional "topics" argument deprecated. Please use optional "--topics" argument instead.
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797069111.948601946] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797069111.948609154] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1797069111.951136294] [rosbag2_recorder]: Starting recording to '/tmp/jetbot-lab-1212/release-cross-1/bag'
+[INFO] [1797069111.953780768] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797069111.953792726] [rosbag2_recorder]: Recording...
+[INFO] [1797069111.953808685] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1797069112.053079520] [rosbag2_recorder]: Subscribed to topic '/jetbot/cmd_vel'
+[INFO] [1797069112.055005198] [rosbag2_recorder]: Subscribed to topic '/clock'
+[INFO] [1797069112.057312712] [rosbag2_recorder]: Subscribed to topic '/jetbot/camera_info'
+[INFO] [1797069112.059391849] [rosbag2_recorder]: Subscribed to topic '/jetbot/odom'
+[INFO] [1797069112.059899185] [rosbag2_recorder]: Subscribed to topic '/jetbot/rgb'
+[INFO] [1797069112.059906852] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1797069112.059909394] [rosbag2_recorder]: Topics discovery stopped.
+[parameter_bridge-3] [INFO] [1797069112.511748766] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[INFO] [1797069138.755224067] [rosbag2_recorder]: Pausing recording.
+[INFO] [1797069138.755322693] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797069138.757387122] [rosbag2_recorder]: Recording stopped
+[INFO] [1797069138.760145138] [rosbag2_recorder]: Event publisher thread: Exited
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [control.py-4]: sending signal 'SIGINT' to process[control.py-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797069138.927721001] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1797069138.928038961] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 10348]
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 10349]
+[INFO] [control.py-4]: process has finished cleanly [pid 10350]
+[INFO] [gz-1]: process has finished cleanly [pid 10347]

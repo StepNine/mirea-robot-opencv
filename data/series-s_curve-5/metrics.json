@@ -1,0 +1,30 @@
+{
+  "run": "series-s_curve-5",
+  "route": "s_curve",
+  "end_state": "GOAL",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      10.935,
+      "GOAL"
+    ]
+  ],
+  "end_s": 15.025,
+  "goal_error_m": 0.05197526181235557,
+  "cross_track_rmse_m": 0.01352780878704805,
+  "minimum_horizontal_gap_m": 11.588910090739876,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.007344229278786781,
+  "yaw_mae_rad": 0.003311560187026805,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 225,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.1226644358768643,
+  "final_xy": [
+    1.329737974011121,
+    -0.013234673549286136
+  ]
+}

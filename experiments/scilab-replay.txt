@@ -1,0 +1,21 @@
+Running head_on ...
+  arrived=1 collision=0 clearance=0.1712 time=12.60 infeasible=0
+Running cross_accel ...
+  arrived=1 collision=0 clearance=0.1719 time=12.40 infeasible=0
+Running static ...
+  arrived=1 collision=0 clearance=0.1721 time=12.50 infeasible=0
+Running multiple ...
+  arrived=1 collision=0 clearance=0.2560 time=12.20 infeasible=0
+Running empty ...
+  arrived=1 collision=0 clearance=100.0000 time=12.20 infeasible=0
+Running unavoidable ...
+  arrived=0 collision=1 clearance=-0.0060 time=0.03 infeasible=1
+DONE: results saved to /Users/dima/Documents/Codex/2026-12-12/new-chat/work/scilab-run/scilab/../results/
+
+b3b463bb8ebd420f7bb03d0d75598ef70897437e764d501a43556c9405fb4d91  scilab_cross_accel.csv
+76fdbfbcd4475de723841d14c59c3b757ee705e14fdd43ee1147171e7860e28f  scilab_empty.csv
+8271758a5c43c8e74ef99d333d147ba227512f26e91b3916bf2ff0a4b9bfe342  scilab_head_on.csv
+963fa384cf9844217a40878f1d814fa80a6053367a0e15ac45c9d97fddd36cfb  scilab_multiple.csv
+b585e6aec3d127e20f303e733b1d9c8cb03d2003b1d8857f60ae376957d93af0  scilab_static.csv
+2f3d17f0b2f805f2741e9db97a5dff207a9f62a8e3639c1a3061f626dea23d78  scilab_summary.csv
+bdd7c0d8ed44da365b654da2451c30a20c73af0f1660d1f176cbd942e15d2888  scilab_unavoidable.csv

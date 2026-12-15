@@ -1,0 +1,34 @@
+{
+  "run": "final-drop",
+  "route": "line",
+  "end_state": "FAULT",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      4.010000000000001,
+      "FAULT"
+    ]
+  ],
+  "end_s": 10.025,
+  "goal_error_m": 0.849528408116939,
+  "cross_track_rmse_m": 0.004592877721547742,
+  "minimum_horizontal_gap_m": 12.105001363662177,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.007314475082745022,
+  "yaw_mae_rad": 0.0020117269509001418,
+  "pose_valid_fraction": 0.9782608695652174,
+  "frames_logged": 46,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.005943849864788947,
+  "final_xy": [
+    0.5304923856453755,
+    0.005943849864788947
+  ],
+  "last_frame_s": 3.0,
+  "fault_s": 4.010000000000001,
+  "last_frame_to_fault_s": 1.0100000000000007,
+  "drift_after_zero_m": 0.002503189584304604
+}

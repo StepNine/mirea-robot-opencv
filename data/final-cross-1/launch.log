@@ -1,0 +1,42 @@
+[INFO] [launch]: All log files can be found below /home/dima.guest/.ros/log/2026-12-12-04-48-53-597353-lima-ros-6830
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [6862]
+[INFO] [parameter_bridge-2]: process started with pid [6863]
+[INFO] [parameter_bridge-3]: process started with pid [6864]
+[INFO] [control.py-4]: process started with pid [6865]
+[parameter_bridge-3] [INFO] [1797068933.846009101] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068933.847382442] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/camera_info (gz.msgs.CameraInfo) -> /jetbot/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-2] [INFO] [1797068933.848765534] [camera_bridge]: Creating GZ->ROS Bridge: [/jetbot/rgb (gz.msgs.Image) -> /jetbot/rgb (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068933.848743784] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/odom (gz.msgs.Odometry) -> /jetbot/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068933.853401353] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/jetbot/cmd_vel (geometry_msgs/msg/Twist) -> /jetbot/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068936.281734013] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [control.py-4]: sending signal 'SIGINT' to process[control.py-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[parameter_bridge-3] [INFO] [1797068962.227949301] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1797068962.228337719] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[control.py-4] Traceback (most recent call last):
+[control.py-4]   File "/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py", line 250, in <module>
+[control.py-4]     rclpy.spin_once(node, timeout_sec=.1)
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 226, in spin_once
+[control.py-4]     executor.spin_once(timeout_sec=timeout_sec)
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[control.py-4]     self._spin_once_impl(timeout_sec)
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+[control.py-4]     raise handler.exception()
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+[control.py-4]     result = coro.send(None)
+[control.py-4]              ^^^^^^^^^^^^^^^
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+[control.py-4]     call_coroutine = take_from_wait_list(entity)
+[control.py-4]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+[control.py-4]     msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+[control.py-4]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[control.py-4] RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 6864]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 6863]
+[INFO] [gz-1]: process has finished cleanly [pid 6862]
+[ERROR] [control.py-4]: process has died [pid 6865, exit code 1, cmd '/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py line markers /tmp/jetbot-lab-1212/final-cross-1 off none pursuit --ros-args --params-file /tmp/launch_params_3nkzfgj9'].

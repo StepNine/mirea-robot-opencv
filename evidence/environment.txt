@@ -1,0 +1,31 @@
+Linux aarch64
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+ROS_DISTRO=jazzy
+8.15.0
+Python 3.12.3
+python3-colcon-core	0.21.3+upstream-1
+python3-jinja2	3.1.2-1ubuntu1.3
+python3-numpy	1:1.26.4+ds-6ubuntu1
+python3-opencv:arm64	4.6.0+dfsg-13.1ubuntu1
+python3-scipy	1.11.4-6build1
+ros-jazzy-cv-bridge	4.1.0-1noble.20261105.225254
+ros-jazzy-rclpy	7.1.13-1noble.20261105.191212
+ros-jazzy-ros-gz-bridge	1.0.25-1noble.20261105.201232
+ros-jazzy-ros-gz-sim	1.0.25-1noble.20261106.052704
+ros-jazzy-rosbag2	0.26.11-1noble.20261106.065044
+ros-jazzy-gz-msgs-vendor	0.0.8-1noble.20261026.185102
+ros-jazzy-gz-sim-vendor	0.0.13-1noble.20261030.123046
+ros-jazzy-gz-transport-vendor	0.0.9-1noble.20261026.210912
+ros-jazzy-rosbag2-storage-mcap	0.26.11-1noble.20261106.020513

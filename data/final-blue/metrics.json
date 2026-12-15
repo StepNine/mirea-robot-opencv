@@ -1,0 +1,30 @@
+{
+  "run": "final-blue",
+  "route": "line",
+  "end_state": "UNKNOWN",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      2.0,
+      "UNKNOWN"
+    ]
+  ],
+  "end_s": 11.03,
+  "goal_error_m": 1.1195351023663556,
+  "cross_track_rmse_m": 0.003784639493454276,
+  "minimum_horizontal_gap_m": 0.32044464349746704,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.006203610690043772,
+  "yaw_mae_rad": 0.0008574622016586153,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 165,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.004247648488826089,
+  "final_xy": [
+    0.26047295570282797,
+    0.004247648488826089
+  ]
+}

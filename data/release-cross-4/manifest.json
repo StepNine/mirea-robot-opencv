@@ -1,0 +1,25 @@
+{
+  "folder": "release-cross-4",
+  "scenario": "cross",
+  "route": "line",
+  "pose": "markers",
+  "bag": false,
+  "seconds": 25.0,
+  "model": "none",
+  "controller": "pursuit",
+  "avoid": "off",
+  "camera_off": null,
+  "system": "Linux-6.8.0-151-generic-aarch64-with-glibc2.39",
+  "simulator": "Gazebo Harmonic",
+  "started_utc": "2026-12-12T09:53:18Z",
+  "sources_sha256": {
+    "CMakeLists.txt": "43fb15d994732e5d96d34c1e80355001b1a776f35ab7547192c1f15a1bae3ca8",
+    "arena.sdf.j2": "ea2ef92707bb3a9e263b7031bec4a964a57814a07b57ee244bcfe58baf75f53b",
+    "control.py": "42fb583bae1fa0f2c600cf9c0fd22ed3b8b3b6c2cdb15fe8de211bef4b5eb58e",
+    "demo.launch.py": "2427157b94328fc40985014d41027f018d42ba71825337edabc83d0269932de0",
+    "detour.py": "06177f8ae54179128248b114daa5dbc60f47007571a85e2839600e39199a1a4e",
+    "markers.json": "b9d322acf44b175b52df1385cff8a5071c50057e9ecf642de9255c84b9036ad4",
+    "package.xml": "eb5df835acd72f899e8fc8c2e2150c4330a0788fd7e79a54a07e5c72090e7bd6",
+    "relative_depth.py": "7825e24da344fb16f0b810eff83cb953fbbc248c55f13868953ee404a69a511e"
+  }
+}

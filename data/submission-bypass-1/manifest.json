@@ -1,0 +1,26 @@
+{
+  "folder": "submission-bypass-1",
+  "scenario": "passing",
+  "route": "line",
+  "pose": "markers",
+  "bag": false,
+  "seconds": 29.0,
+  "model": "none",
+  "controller": "pursuit",
+  "avoid": "on",
+  "halt_box_at": null,
+  "camera_off": null,
+  "system": "Linux-6.8.0-151-generic-aarch64-with-glibc2.39",
+  "simulator": "Gazebo Harmonic",
+  "started_utc": "2026-12-12T10:07:09Z",
+  "sources_sha256": {
+    "CMakeLists.txt": "43fb15d994732e5d96d34c1e80355001b1a776f35ab7547192c1f15a1bae3ca8",
+    "arena.sdf.j2": "ea2ef92707bb3a9e263b7031bec4a964a57814a07b57ee244bcfe58baf75f53b",
+    "control.py": "70e2ddfc7d3a59827dbc77adc7bf54168c1c06133843b7fea4bc287b18063b72",
+    "demo.launch.py": "68bcd152d15edf96b23d512af8ae719af3660e20a892dd257672a77b44523b16",
+    "detour.py": "06177f8ae54179128248b114daa5dbc60f47007571a85e2839600e39199a1a4e",
+    "markers.json": "b9d322acf44b175b52df1385cff8a5071c50057e9ecf642de9255c84b9036ad4",
+    "package.xml": "eb5df835acd72f899e8fc8c2e2150c4330a0788fd7e79a54a07e5c72090e7bd6",
+    "relative_depth.py": "7825e24da344fb16f0b810eff83cb953fbbc248c55f13868953ee404a69a511e"
+  }
+}

@@ -1,0 +1,2549 @@
+[
+  {
+    "run": "camera-eight",
+    "route": "eight",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        28.47,
+        "GOAL"
+      ]
+    ],
+    "end_s": 46.145,
+    "goal_error_m": 0.05577703464401918,
+    "cross_track_rmse_m": 0.009473704604194748,
+    "minimum_horizontal_gap_m": 11.98321895200082,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.013926950335860796,
+    "yaw_mae_rad": 0.005631483789475384,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 692,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.2715439668114136,
+    "final_xy": [
+      -0.04053234203228811,
+      -0.03831718730619131
+    ]
+  },
+  {
+    "run": "camera-heading",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        21.67,
+        "GOAL"
+      ]
+    ],
+    "end_s": 35.115,
+    "goal_error_m": 0.054260763494800336,
+    "cross_track_rmse_m": 0.01917316067424583,
+    "minimum_horizontal_gap_m": 11.737777439141942,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.009467026023970591,
+    "yaw_mae_rad": 0.0030909856816390166,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 526,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.9041502756813984,
+    "final_xy": [
+      -0.048741652433817756,
+      0.02384285580754903
+    ]
+  },
+  {
+    "run": "camera-rectangle",
+    "route": "rectangle",
+    "end_state": "FAULT",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        14.135,
+        "FAULT"
+      ]
+    ],
+    "end_s": 41.155,
+    "goal_error_m": 0.90637682221759,
+    "cross_track_rmse_m": 0.007377901423310819,
+    "minimum_horizontal_gap_m": 11.473454654175749,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.010056308255010258,
+    "yaw_mae_rad": 0.003353307033391323,
+    "pose_valid_fraction": 0.33063209076175043,
+    "frames_logged": 617,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.5520728830027303,
+    "final_xy": [
+      0.7206733483439443,
+      0.549680697168806
+    ]
+  },
+  {
+    "run": "camera-s_curve",
+    "route": "s_curve",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 18.075,
+    "goal_error_m": 0.05158290206641066,
+    "cross_track_rmse_m": 0.013127947208510841,
+    "minimum_horizontal_gap_m": 11.589006957411419,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.005684239540647307,
+    "yaw_mae_rad": 0.0032907562027295915,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 270,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.12297018063994916,
+    "final_xy": [
+      1.3300487490743713,
+      -0.012871220476621623
+    ]
+  },
+  {
+    "run": "final-blue",
+    "route": "line",
+    "end_state": "UNKNOWN",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.0,
+        "UNKNOWN"
+      ]
+    ],
+    "end_s": 11.03,
+    "goal_error_m": 1.1195351023663556,
+    "cross_track_rmse_m": 0.003784639493454276,
+    "minimum_horizontal_gap_m": 0.32044464349746704,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.006203610690043772,
+    "yaw_mae_rad": 0.0008574622016586153,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 165,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004247648488826089,
+    "final_xy": [
+      0.26047295570282797,
+      0.004247648488826089
+    ]
+  },
+  {
+    "run": "final-bypass-1",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        4.2,
+        "AVOID"
+      ],
+      [
+        23.135,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.075,
+    "goal_error_m": 0.05943658036675599,
+    "cross_track_rmse_m": 0.2210014378780295,
+    "minimum_horizontal_gap_m": 0.18429017249332424,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01326218303961291,
+    "yaw_mae_rad": 0.009552633388231216,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 436,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.3642096114818962,
+    "final_xy": [
+      1.803208976451942,
+      0.0175352995428576
+    ]
+  },
+  {
+    "run": "final-bypass-2",
+    "route": "line",
+    "end_state": "BLOCKED",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        4.2,
+        "AVOID"
+      ],
+      [
+        8.335,
+        "BLOCKED"
+      ]
+    ],
+    "end_s": 29.085,
+    "goal_error_m": 1.2310862936186087,
+    "cross_track_rmse_m": 0.21170377176358074,
+    "minimum_horizontal_gap_m": 0.20420759317664958,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.016680672386453002,
+    "yaw_mae_rad": 0.011509833388765005,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 436,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.24748800115229658,
+    "final_xy": [
+      0.654046787134242,
+      0.24748800115229658
+    ]
+  },
+  {
+    "run": "final-bypass-3",
+    "route": "line",
+    "end_state": "BLOCKED",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.07,
+        "WAIT"
+      ],
+      [
+        4.335,
+        "AVOID"
+      ],
+      [
+        8.4,
+        "BLOCKED"
+      ]
+    ],
+    "end_s": 29.04,
+    "goal_error_m": 1.2455147718095925,
+    "cross_track_rmse_m": 0.22340185568813678,
+    "minimum_horizontal_gap_m": 0.22305344112154527,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.004681828318207002,
+    "yaw_mae_rad": 0.0016920356678894696,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 435,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.26085996978620735,
+    "final_xy": [
+      0.6421087392714241,
+      0.26085996978620735
+    ]
+  },
+  {
+    "run": "final-circle",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.535,
+        "GOAL"
+      ]
+    ],
+    "end_s": 30.145,
+    "goal_error_m": 0.31457038364040424,
+    "cross_track_rmse_m": 0.17537627830973626,
+    "minimum_horizontal_gap_m": 11.819206993774197,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.2785600676752937,
+    "yaw_mae_rad": 0.5598257215366377,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 452,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.8018728712773198,
+    "final_xy": [
+      0.2897850506944272,
+      0.12238934045781642
+    ]
+  },
+  {
+    "run": "final-cross-1",
+    "route": "line",
+    "end_state": "FAULT",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        7.135,
+        "FAULT"
+      ]
+    ],
+    "end_s": 25.155,
+    "goal_error_m": 1.075058829270831,
+    "cross_track_rmse_m": 0.007561755441945947,
+    "minimum_horizontal_gap_m": 0.27417194843292236,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.017947720453865362,
+    "yaw_mae_rad": 0.003798611711598188,
+    "pose_valid_fraction": 0.9549071618037135,
+    "frames_logged": 377,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.007961117386975237,
+    "final_xy": [
+      0.304970648306233,
+      -0.007961117386975237
+    ]
+  },
+  {
+    "run": "final-cross-2",
+    "route": "line",
+    "end_state": "FAULT",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        7.07,
+        "FAULT"
+      ]
+    ],
+    "end_s": 25.025,
+    "goal_error_m": 1.0736541960328736,
+    "cross_track_rmse_m": 0.0035448505353229097,
+    "minimum_horizontal_gap_m": 0.27176347374916077,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.038920638809604766,
+    "yaw_mae_rad": 0.009196686229858843,
+    "pose_valid_fraction": 0.952,
+    "frames_logged": 375,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.0037586016120623768,
+    "final_xy": [
+      0.3063523829612818,
+      -0.0037586016120623768
+    ]
+  },
+  {
+    "run": "final-cross-3",
+    "route": "line",
+    "end_state": "FAULT",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        7.135,
+        "FAULT"
+      ]
+    ],
+    "end_s": 25.135,
+    "goal_error_m": 1.0744156656490937,
+    "cross_track_rmse_m": 0.007042890566844525,
+    "minimum_horizontal_gap_m": 0.275661438703537,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.021630294645194524,
+    "yaw_mae_rad": 0.007149592616745097,
+    "pose_valid_fraction": 0.9522546419098143,
+    "frames_logged": 377,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.007387360444493767,
+    "final_xy": [
+      0.30560973129041785,
+      -0.007387360444493767
+    ]
+  },
+  {
+    "run": "final-cross-4",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        14.135,
+        "TRACK"
+      ],
+      [
+        22.0,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.145,
+    "goal_error_m": 0.05166925469579091,
+    "cross_track_rmse_m": 0.0027353304272446657,
+    "minimum_horizontal_gap_m": 0.27514541149139404,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.013096464000033992,
+    "yaw_mae_rad": 0.0032168419279689836,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 377,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004771349068993206,
+    "final_xy": [
+      1.328414004801356,
+      0.0029320607401615386
+    ]
+  },
+  {
+    "run": "final-cross-5",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        14.0,
+        "TRACK"
+      ],
+      [
+        21.87,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.12,
+    "goal_error_m": 0.052512845538162295,
+    "cross_track_rmse_m": 0.0024287665819184897,
+    "minimum_horizontal_gap_m": 0.2768291234970093,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.015866493687464994,
+    "yaw_mae_rad": 0.004017947909067018,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 376,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004495013150328909,
+    "final_xy": [
+      1.3275769662066172,
+      0.0030699306853335558
+    ]
+  },
+  {
+    "run": "final-dark",
+    "route": "line",
+    "end_state": "INIT",
+    "transitions": [
+      [
+        0.07,
+        "INIT"
+      ]
+    ],
+    "end_s": 25.12,
+    "goal_error_m": 1.38,
+    "cross_track_rmse_m": 9.921590581184321e-17,
+    "minimum_horizontal_gap_m": 0.5829999446868896,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": null,
+    "yaw_mae_rad": null,
+    "pose_valid_fraction": 0.0,
+    "frames_logged": 376,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 1.0074088926309503e-16,
+    "final_xy": [
+      -1.1312835825920028e-20,
+      -1.0074088926309503e-16
+    ]
+  },
+  {
+    "run": "final-drop",
+    "route": "line",
+    "end_state": "FAULT",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        4.010000000000001,
+        "FAULT"
+      ]
+    ],
+    "end_s": 10.025,
+    "goal_error_m": 0.849528408116939,
+    "cross_track_rmse_m": 0.004592877721547742,
+    "minimum_horizontal_gap_m": 12.105001363662177,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.007314475082745022,
+    "yaw_mae_rad": 0.0020117269509001418,
+    "pose_valid_fraction": 0.9782608695652174,
+    "frames_logged": 46,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.005943849864788947,
+    "final_xy": [
+      0.5304923856453755,
+      0.005943849864788947
+    ],
+    "last_frame_s": 3.0,
+    "fault_s": 4.010000000000001,
+    "last_frame_to_fault_s": 1.0100000000000007,
+    "drift_after_zero_m": 0.002503189584304604
+  },
+  {
+    "run": "final-eight",
+    "route": "eight",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        28.87,
+        "GOAL"
+      ]
+    ],
+    "end_s": 43.05,
+    "goal_error_m": 0.5161998425499948,
+    "cross_track_rmse_m": 0.3197251239241835,
+    "minimum_horizontal_gap_m": 11.978398388395311,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.4369957944077602,
+    "yaw_mae_rad": 0.2367247954620369,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 645,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.7188667741773742,
+    "final_xy": [
+      0.10283493508943718,
+      0.5058529960114801
+    ]
+  },
+  {
+    "run": "final-heading",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.135,
+        "GOAL"
+      ]
+    ],
+    "end_s": 32.085,
+    "goal_error_m": 0.31141247688782003,
+    "cross_track_rmse_m": 0.18821127655852538,
+    "minimum_horizontal_gap_m": 11.825112702851929,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.2810720419495741,
+    "yaw_mae_rad": 0.5812706236111367,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 481,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.7967807232217508,
+    "final_xy": [
+      0.28532957449417284,
+      0.12475882606205156
+    ]
+  },
+  {
+    "run": "final-line",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.2,
+        "GOAL"
+      ]
+    ],
+    "end_s": 15.1,
+    "goal_error_m": 0.052450036593056026,
+    "cross_track_rmse_m": 0.00015993732805221522,
+    "minimum_horizontal_gap_m": 11.578150969789922,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.0015417741865878637,
+    "yaw_mae_rad": 2.5920966632113646e-10,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 226,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 6.483540487305986e-11,
+    "final_xy": [
+      1.3275499634069439,
+      6.241262047535306e-11
+    ]
+  },
+  {
+    "run": "final-marker-circle",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.0,
+        "GOAL"
+      ]
+    ],
+    "end_s": 31.145,
+    "goal_error_m": 0.055270050603603856,
+    "cross_track_rmse_m": 0.013783493240564871,
+    "minimum_horizontal_gap_m": 11.730220699922265,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.012611347730521884,
+    "yaw_mae_rad": 0.0036902993962499163,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 467,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.9118180777668636,
+    "final_xy": [
+      -0.05090735343253179,
+      0.02152254307047
+    ]
+  },
+  {
+    "run": "final-marker-line",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.2,
+        "GOAL"
+      ]
+    ],
+    "end_s": 15.1,
+    "goal_error_m": 0.05199206668526749,
+    "cross_track_rmse_m": 0.0024835230773492256,
+    "minimum_horizontal_gap_m": 11.575816654481837,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.005279580535307068,
+    "yaw_mae_rad": 0.0011138980970600246,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 226,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.003337100625839059,
+    "final_xy": [
+      1.3280683325112368,
+      0.002505376227604799
+    ]
+  },
+  {
+    "run": "final-neural",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        13.335,
+        "TRACK"
+      ],
+      [
+        22.0,
+        "GOAL"
+      ]
+    ],
+    "end_s": 30.05,
+    "goal_error_m": 0.051325784937920324,
+    "cross_track_rmse_m": 0.0025841144481827416,
+    "minimum_horizontal_gap_m": 0.3190416395664215,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.019932784801474538,
+    "yaw_mae_rad": 0.004872476771574337,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 450,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004289350403603715,
+    "final_xy": [
+      1.328748911552611,
+      0.002768055716846799
+    ]
+  },
+  {
+    "run": "final-rectangle",
+    "route": "rectangle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.8,
+        "GOAL"
+      ]
+    ],
+    "end_s": 34.08,
+    "goal_error_m": 0.4064615001657303,
+    "cross_track_rmse_m": 0.25914283868179566,
+    "minimum_horizontal_gap_m": 11.538229270150305,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.31733928671140726,
+    "yaw_mae_rad": 0.42452036982740937,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 511,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.5063474952181277,
+    "final_xy": [
+      0.28336226639110373,
+      -0.29140483369819575
+    ]
+  },
+  {
+    "run": "final-s_curve",
+    "route": "s_curve",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 18.075,
+    "goal_error_m": 0.08302401936619581,
+    "cross_track_rmse_m": 0.020139579740941573,
+    "minimum_horizontal_gap_m": 11.622255094445713,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.027575108311890615,
+    "yaw_mae_rad": 0.047455692193034416,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 271,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.14999016833075102,
+    "final_xy": [
+      1.3033820142664336,
+      -0.031979244110039474
+    ]
+  },
+  {
+    "run": "final-static",
+    "route": "line",
+    "end_state": "WAIT",
+    "transitions": [
+      [
+        0.7350000000000001,
+        "TRACK"
+      ],
+      [
+        1.935,
+        "WAIT"
+      ]
+    ],
+    "end_s": 11.07,
+    "goal_error_m": 1.2200438799480526,
+    "cross_track_rmse_m": 0.0012168124474770015,
+    "minimum_horizontal_gap_m": 0.42300939559936523,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.004403596128322868,
+    "yaw_mae_rad": 0.0013813863224905586,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 156,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.0013442237988080836,
+    "final_xy": [
+      0.15995686057374295,
+      0.0013442237988080836
+    ]
+  },
+  {
+    "run": "final-time",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        14.735,
+        "GOAL"
+      ]
+    ],
+    "end_s": 19.065,
+    "goal_error_m": 0.004999979602994748,
+    "cross_track_rmse_m": 0.00359990514531551,
+    "minimum_horizontal_gap_m": 11.543027410956784,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.006337917640770113,
+    "yaw_mae_rad": 0.0020867306462191157,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 286,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004593388611608929,
+    "final_xy": [
+      1.3846747757758353,
+      0.0017737721037455467
+    ],
+    "timed_xy_rmse_m": 0.004047715060081296
+  },
+  {
+    "run": "final-touch",
+    "route": "line",
+    "end_state": "TRACK",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ]
+    ],
+    "end_s": 2.005,
+    "goal_error_m": 1.1213131247683754,
+    "cross_track_rmse_m": 0.0001455823470902719,
+    "minimum_horizontal_gap_m": 0.0,
+    "contact_timestamps": 342,
+    "pose_xy_rmse_m": 0.0016520578858129887,
+    "yaw_mae_rad": 1.0509762979700764e-08,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 30,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 2.905550136369001e-09,
+    "final_xy": [
+      0.2586868752316246,
+      -2.905550136369001e-09
+    ]
+  },
+  {
+    "run": "final-toward",
+    "route": "line",
+    "end_state": "FAULT",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.6,
+        "WAIT"
+      ],
+      [
+        13.27,
+        "FAULT"
+      ]
+    ],
+    "end_s": 16.12,
+    "goal_error_m": 0.9041560809663096,
+    "cross_track_rmse_m": 0.003142863417881797,
+    "minimum_horizontal_gap_m": 0.04229468107223511,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.0077992596659651765,
+    "yaw_mae_rad": 0.0017573264329318276,
+    "pose_valid_fraction": 0.7842323651452282,
+    "frames_logged": 241,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.0034584453736502987,
+    "final_xy": [
+      0.47585053342715866,
+      0.0034584453736502987
+    ]
+  },
+  {
+    "run": "measured-dark",
+    "route": "line",
+    "end_state": "FAULT",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        0.6000000000000001,
+        "FAULT"
+      ]
+    ],
+    "end_s": 27.04,
+    "goal_error_m": 1.3725763047697623,
+    "cross_track_rmse_m": 0.00016238242269113655,
+    "minimum_horizontal_gap_m": 0.5754376649856567,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.05162627772692556,
+    "yaw_mae_rad": 0.010867126442917143,
+    "pose_valid_fraction": 0.037037037037037035,
+    "frames_logged": 405,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 2.727330839182352e-06,
+    "final_xy": [
+      0.007423695232881746,
+      2.69413119037265e-06
+    ]
+  },
+  {
+    "run": "measured-toward",
+    "route": "line",
+    "end_state": "WAIT",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.6,
+        "WAIT"
+      ]
+    ],
+    "end_s": 18.02,
+    "goal_error_m": 0.9035071741215941,
+    "cross_track_rmse_m": 0.004850717576831577,
+    "minimum_horizontal_gap_m": 0.3138691782951355,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.005645634971189353,
+    "yaw_mae_rad": 0.0006275656582930653,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 270,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.0053507065370897704,
+    "final_xy": [
+      0.47650866986520407,
+      0.0053507065370897704
+    ]
+  },
+  {
+    "run": "release-bypass-1",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        4.2,
+        "AVOID"
+      ],
+      [
+        23.27,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.205,
+    "goal_error_m": 0.06050643812273216,
+    "cross_track_rmse_m": 0.2298859344900281,
+    "minimum_horizontal_gap_m": 0.19996203706362276,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.00700476442524425,
+    "yaw_mae_rad": 0.0037626816348694738,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 438,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.38003815164148097,
+    "final_xy": [
+      1.8075333231028896,
+      0.03013763211790583
+    ]
+  },
+  {
+    "run": "release-bypass-2",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        4.2,
+        "AVOID"
+      ],
+      [
+        23.27,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.025,
+    "goal_error_m": 0.0577737279731011,
+    "cross_track_rmse_m": 0.22775040638965147,
+    "minimum_horizontal_gap_m": 0.1969609481872393,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.006777759092433985,
+    "yaw_mae_rad": 0.003434364086452049,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 435,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.3763378526597268,
+    "final_xy": [
+      1.8096778387059596,
+      0.02838104519933069
+    ]
+  },
+  {
+    "run": "release-bypass-3",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.07,
+        "WAIT"
+      ],
+      [
+        4.335,
+        "AVOID"
+      ],
+      [
+        23.335,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.155,
+    "goal_error_m": 0.05632908450262007,
+    "cross_track_rmse_m": 0.22589913696545494,
+    "minimum_horizontal_gap_m": 0.19591999027111787,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.007064637647671024,
+    "yaw_mae_rad": 0.004113874712572211,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 437,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.37553803685362386,
+    "final_xy": [
+      1.8108802411489557,
+      0.027571997593909686
+    ]
+  },
+  {
+    "run": "release-bypass-4",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        4.2,
+        "AVOID"
+      ],
+      [
+        23.335,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.1,
+    "goal_error_m": 0.05764797913835104,
+    "cross_track_rmse_m": 0.22913426667775796,
+    "minimum_horizontal_gap_m": 0.19993585484099655,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.00738837498130756,
+    "yaw_mae_rad": 0.00427952183785585,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 436,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.3800249526611901,
+    "final_xy": [
+      1.8095266732776178,
+      0.027851979971115354
+    ]
+  },
+  {
+    "run": "release-bypass-5",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        4.2,
+        "AVOID"
+      ],
+      [
+        23.335,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.04,
+    "goal_error_m": 0.05726413334738445,
+    "cross_track_rmse_m": 0.22959146219784002,
+    "minimum_horizontal_gap_m": 0.19957560148534814,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.0070462810822135465,
+    "yaw_mae_rad": 0.003796235355073268,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 435,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.3786602824300186,
+    "final_xy": [
+      1.8098343464253577,
+      0.027614998994314546
+    ]
+  },
+  {
+    "run": "release-cross-1",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.27,
+        "WAIT"
+      ],
+      [
+        13.935,
+        "TRACK"
+      ],
+      [
+        21.87,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.315,
+    "goal_error_m": 0.05175262983112691,
+    "cross_track_rmse_m": 0.0024151745914041773,
+    "minimum_horizontal_gap_m": 0.2854872941970825,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.011555413317354038,
+    "yaw_mae_rad": 0.0029840997259580368,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 379,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004425677200466177,
+    "final_xy": [
+      1.3283216571866132,
+      0.0027719268568511374
+    ]
+  },
+  {
+    "run": "release-cross-2",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.27,
+        "WAIT"
+      ],
+      [
+        13.870000000000001,
+        "TRACK"
+      ],
+      [
+        21.87,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.13,
+    "goal_error_m": 0.048151650638546956,
+    "cross_track_rmse_m": 0.0021495415086906964,
+    "minimum_horizontal_gap_m": 0.2854384481906891,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.009346142921150703,
+    "yaw_mae_rad": 0.0024706647797607586,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 376,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004793673948265779,
+    "final_xy": [
+      1.3319133708480053,
+      0.0025015107465739673
+    ]
+  },
+  {
+    "run": "release-cross-3",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        14.0,
+        "TRACK"
+      ],
+      [
+        21.87,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.13,
+    "goal_error_m": 0.051264990906393824,
+    "cross_track_rmse_m": 0.002230951280376066,
+    "minimum_horizontal_gap_m": 0.2752705216407776,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01876972223331249,
+    "yaw_mae_rad": 0.004571450176903842,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 377,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004209147412012894,
+    "final_xy": [
+      1.3287889098982217,
+      0.002350221951263567
+    ]
+  },
+  {
+    "run": "release-cross-4",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.27,
+        "WAIT"
+      ],
+      [
+        14.0,
+        "TRACK"
+      ],
+      [
+        21.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.14,
+    "goal_error_m": 0.052129822030210105,
+    "cross_track_rmse_m": 0.002088258005012716,
+    "minimum_horizontal_gap_m": 0.28422731161117554,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.014714478603351032,
+    "yaw_mae_rad": 0.004359237488657751,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 377,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.0037637420116337205,
+    "final_xy": [
+      1.3279738811081152,
+      0.003286532815728124
+    ]
+  },
+  {
+    "run": "release-cross-5",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.27,
+        "WAIT"
+      ],
+      [
+        13.935,
+        "TRACK"
+      ],
+      [
+        21.87,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.1,
+    "goal_error_m": 0.05198677897859012,
+    "cross_track_rmse_m": 0.002179332635599826,
+    "minimum_horizontal_gap_m": 0.28465592861175537,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.013014392045033534,
+    "yaw_mae_rad": 0.003959203677766839,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 376,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.00417840488200396,
+    "final_xy": [
+      1.3281539747323619,
+      0.0038229376814456896
+    ]
+  },
+  {
+    "run": "series-circle-1",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.0,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.15,
+    "goal_error_m": 0.05468759507449352,
+    "cross_track_rmse_m": 0.012745950226136301,
+    "minimum_horizontal_gap_m": 11.729718240856506,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.013477123948761572,
+    "yaw_mae_rad": 0.004101301874606007,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 422,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.9115235887784334,
+    "final_xy": [
+      -0.05092047156038752,
+      0.0199458925871856
+    ]
+  },
+  {
+    "run": "series-circle-2",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.0,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.125,
+    "goal_error_m": 0.05590387556942596,
+    "cross_track_rmse_m": 0.012071608634287034,
+    "minimum_horizontal_gap_m": 11.730859166414072,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.011807869606261465,
+    "yaw_mae_rad": 0.003595671806988472,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 421,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.912271431956108,
+    "final_xy": [
+      -0.0526963884982279,
+      0.01866370656985657
+    ]
+  },
+  {
+    "run": "series-circle-3",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.0,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.08,
+    "goal_error_m": 0.05440152978108812,
+    "cross_track_rmse_m": 0.012632046744504152,
+    "minimum_horizontal_gap_m": 11.730253134911235,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.011689750266761287,
+    "yaw_mae_rad": 0.00350929511128131,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 421,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.9111575967976261,
+    "final_xy": [
+      -0.05056850131242195,
+      0.020058741673849044
+    ]
+  },
+  {
+    "run": "series-circle-4",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.0,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.13,
+    "goal_error_m": 0.054892125077972656,
+    "cross_track_rmse_m": 0.012757433768794754,
+    "minimum_horizontal_gap_m": 11.72929597668621,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.0115363302769158,
+    "yaw_mae_rad": 0.003489984503809235,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 422,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.9112606977989044,
+    "final_xy": [
+      -0.051223979498318827,
+      0.019729402422060813
+    ]
+  },
+  {
+    "run": "series-circle-5",
+    "route": "circle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.07,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.15,
+    "goal_error_m": 0.051487824330661826,
+    "cross_track_rmse_m": 0.012596642093807647,
+    "minimum_horizontal_gap_m": 11.730812287937278,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.012037077651643158,
+    "yaw_mae_rad": 0.003671539460001047,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 422,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.911988032381221,
+    "final_xy": [
+      -0.04769415368229132,
+      0.019397519399012846
+    ]
+  },
+  {
+    "run": "series-eight-1",
+    "route": "eight",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        28.4,
+        "GOAL"
+      ]
+    ],
+    "end_s": 34.145,
+    "goal_error_m": 0.055772825508997474,
+    "cross_track_rmse_m": 0.010806678283275343,
+    "minimum_horizontal_gap_m": 11.984776304926402,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.013607145783398857,
+    "yaw_mae_rad": 0.004760208645794885,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 512,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.26793636786882713,
+    "final_xy": [
+      -0.04071570381682787,
+      -0.03811613212220581
+    ]
+  },
+  {
+    "run": "series-eight-2",
+    "route": "eight",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        28.4,
+        "GOAL"
+      ]
+    ],
+    "end_s": 34.065,
+    "goal_error_m": 0.06041390379803349,
+    "cross_track_rmse_m": 0.01103885595794211,
+    "minimum_horizontal_gap_m": 11.98272273415096,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.014832937918929926,
+    "yaw_mae_rad": 0.005138710479806454,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 511,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.2737783882294131,
+    "final_xy": [
+      -0.04508976132725584,
+      -0.040208869613173326
+    ]
+  },
+  {
+    "run": "series-eight-3",
+    "route": "eight",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        28.47,
+        "GOAL"
+      ]
+    ],
+    "end_s": 34.07,
+    "goal_error_m": 0.05557800239795123,
+    "cross_track_rmse_m": 0.010987333005168725,
+    "minimum_horizontal_gap_m": 11.983422585964384,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01441916931018599,
+    "yaw_mae_rad": 0.005092283268691872,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 510,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.273989814557495,
+    "final_xy": [
+      -0.039388275798932434,
+      -0.039210688340475836
+    ]
+  },
+  {
+    "run": "series-eight-4",
+    "route": "eight",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        28.4,
+        "GOAL"
+      ]
+    ],
+    "end_s": 34.095,
+    "goal_error_m": 0.05831389527367215,
+    "cross_track_rmse_m": 0.01095289011629257,
+    "minimum_horizontal_gap_m": 11.985045686358045,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.015252411270575781,
+    "yaw_mae_rad": 0.00533694093565499,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 511,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.27480674323360865,
+    "final_xy": [
+      -0.04317319937193045,
+      -0.0391993014986284
+    ]
+  },
+  {
+    "run": "series-eight-5",
+    "route": "eight",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        28.335,
+        "GOAL"
+      ]
+    ],
+    "end_s": 34.01,
+    "goal_error_m": 0.05940497057118272,
+    "cross_track_rmse_m": 0.010899501807752834,
+    "minimum_horizontal_gap_m": 11.984778512021302,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.012752654120251394,
+    "yaw_mae_rad": 0.004718356884950161,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 510,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.27090638121047883,
+    "final_xy": [
+      -0.04223158386714551,
+      -0.0417785094592347
+    ]
+  },
+  {
+    "run": "series-line-1",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.27,
+        "GOAL"
+      ]
+    ],
+    "end_s": 14.025,
+    "goal_error_m": 0.04822775107259896,
+    "cross_track_rmse_m": 0.0034124019111256214,
+    "minimum_horizontal_gap_m": 11.573783043048781,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.006942272304631333,
+    "yaw_mae_rad": 0.0021691472895067586,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 210,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.0051062822432191065,
+    "final_xy": [
+      1.3318483317738097,
+      0.0027079181220033346
+    ]
+  },
+  {
+    "run": "series-line-2",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.2,
+        "GOAL"
+      ]
+    ],
+    "end_s": 14.11,
+    "goal_error_m": 0.051689722510147015,
+    "cross_track_rmse_m": 0.0031176358773857714,
+    "minimum_horizontal_gap_m": 11.575447296581967,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.005270002668804163,
+    "yaw_mae_rad": 0.0012123420122910652,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 211,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004168923260138643,
+    "final_xy": [
+      1.3284101418403096,
+      0.003211533627262052
+    ]
+  },
+  {
+    "run": "series-line-3",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.2,
+        "GOAL"
+      ]
+    ],
+    "end_s": 14.125,
+    "goal_error_m": 0.0522878863512551,
+    "cross_track_rmse_m": 0.002899376952597757,
+    "minimum_horizontal_gap_m": 11.576205856482993,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.005131978917991115,
+    "yaw_mae_rad": 0.001444210851068843,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 211,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004416346024173018,
+    "final_xy": [
+      1.3277708045310983,
+      0.0024767316675487717
+    ]
+  },
+  {
+    "run": "series-line-4",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.2,
+        "GOAL"
+      ]
+    ],
+    "end_s": 14.12,
+    "goal_error_m": 0.05182438706596362,
+    "cross_track_rmse_m": 0.002915600027168387,
+    "minimum_horizontal_gap_m": 11.575915921273687,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.005723264731804033,
+    "yaw_mae_rad": 0.0013178588774558893,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 211,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.00415931301968635,
+    "final_xy": [
+      1.3282295101154493,
+      0.0023629371291814688
+    ]
+  },
+  {
+    "run": "series-line-5",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.2,
+        "GOAL"
+      ]
+    ],
+    "end_s": 14.13,
+    "goal_error_m": 0.05200438927812051,
+    "cross_track_rmse_m": 0.00339996128521307,
+    "minimum_horizontal_gap_m": 11.575596769985095,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.005528273787292585,
+    "yaw_mae_rad": 0.002005545877631117,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 211,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.005252953915061422,
+    "final_xy": [
+      1.3280715993215568,
+      0.002810285958647106
+    ]
+  },
+  {
+    "run": "series-rectangle-2",
+    "route": "rectangle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.335,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.05,
+    "goal_error_m": 0.057233580097723544,
+    "cross_track_rmse_m": 0.013298766814483682,
+    "minimum_horizontal_gap_m": 11.472481004520471,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.013088400021929023,
+    "yaw_mae_rad": 0.003730383928496817,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 420,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.5518032439748011,
+    "final_xy": [
+      -0.0008743304605644419,
+      0.057226901340613104
+    ]
+  },
+  {
+    "run": "series-rectangle-3",
+    "route": "rectangle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.4,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.085,
+    "goal_error_m": 0.05499722701768983,
+    "cross_track_rmse_m": 0.01291161217933169,
+    "minimum_horizontal_gap_m": 11.471187759758623,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01329282387796884,
+    "yaw_mae_rad": 0.003827619056714064,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 421,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.552219958323812,
+    "final_xy": [
+      -0.001690184783817286,
+      0.0549712493493814
+    ]
+  },
+  {
+    "run": "series-rectangle-4",
+    "route": "rectangle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.335,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.075,
+    "goal_error_m": 0.05639007975886848,
+    "cross_track_rmse_m": 0.01285359258371059,
+    "minimum_horizontal_gap_m": 11.471284873487608,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.012007011921935706,
+    "yaw_mae_rad": 0.003765355644141312,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 421,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.5530603076795448,
+    "final_xy": [
+      -2.174862379204005e-05,
+      0.05639007556484484
+    ]
+  },
+  {
+    "run": "series-rectangle-5",
+    "route": "rectangle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.4,
+        "GOAL"
+      ]
+    ],
+    "end_s": 28.085,
+    "goal_error_m": 0.053235373010824476,
+    "cross_track_rmse_m": 0.013554352992605326,
+    "minimum_horizontal_gap_m": 11.471785205069011,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.013260374619141075,
+    "yaw_mae_rad": 0.003971537954009185,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 421,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.552654252081546,
+    "final_xy": [
+      -0.0005509725886067798,
+      0.05323252172129574
+    ]
+  },
+  {
+    "run": "series-s_curve-1",
+    "route": "s_curve",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.870000000000001,
+        "GOAL"
+      ]
+    ],
+    "end_s": 15.02,
+    "goal_error_m": 0.0547828193520984,
+    "cross_track_rmse_m": 0.013462724041073463,
+    "minimum_horizontal_gap_m": 11.590994144492788,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.008030116103419468,
+    "yaw_mae_rad": 0.0033638073205374663,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 225,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.12293712695455429,
+    "final_xy": [
+      1.3268627558629078,
+      -0.013326311630744643
+    ]
+  },
+  {
+    "run": "series-s_curve-2",
+    "route": "s_curve",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.870000000000001,
+        "GOAL"
+      ]
+    ],
+    "end_s": 15.02,
+    "goal_error_m": 0.055806008226953786,
+    "cross_track_rmse_m": 0.013251762294235997,
+    "minimum_horizontal_gap_m": 11.592211277398132,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.006044303664808506,
+    "yaw_mae_rad": 0.0028214085653273505,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 225,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.12262603369950927,
+    "final_xy": [
+      1.3259344408427212,
+      -0.013828444136547957
+    ]
+  },
+  {
+    "run": "series-s_curve-3",
+    "route": "s_curve",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 15.03,
+    "goal_error_m": 0.0516904182351031,
+    "cross_track_rmse_m": 0.01338877233789532,
+    "minimum_horizontal_gap_m": 11.58831610838404,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.006147879088128613,
+    "yaw_mae_rad": 0.0035506197595805557,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 225,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.12278314508873013,
+    "final_xy": [
+      1.3297525022875423,
+      -0.012127996988639332
+    ]
+  },
+  {
+    "run": "series-s_curve-4",
+    "route": "s_curve",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.870000000000001,
+        "GOAL"
+      ]
+    ],
+    "end_s": 15.075,
+    "goal_error_m": 0.05484163161974969,
+    "cross_track_rmse_m": 0.01361675682547637,
+    "minimum_horizontal_gap_m": 11.591358011197624,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.005804173392302626,
+    "yaw_mae_rad": 0.002191947577798362,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 226,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.1214349445134487,
+    "final_xy": [
+      1.3268877852201468,
+      -0.013663718377333723
+    ]
+  },
+  {
+    "run": "series-s_curve-5",
+    "route": "s_curve",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        10.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 15.025,
+    "goal_error_m": 0.05197526181235557,
+    "cross_track_rmse_m": 0.01352780878704805,
+    "minimum_horizontal_gap_m": 11.588910090739876,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.007344229278786781,
+    "yaw_mae_rad": 0.003311560187026805,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 225,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.1226644358768643,
+    "final_xy": [
+      1.329737974011121,
+      -0.013234673549286136
+    ]
+  },
+  {
+    "run": "submission-bypass-1",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.07,
+        "WAIT"
+      ],
+      [
+        4.335,
+        "AVOID"
+      ],
+      [
+        23.27,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.025,
+    "goal_error_m": 0.0586130339181353,
+    "cross_track_rmse_m": 0.2258414898900355,
+    "minimum_horizontal_gap_m": 0.19382950133570948,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.007469990523488279,
+    "yaw_mae_rad": 0.004371451741076578,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 435,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.373870686231203,
+    "final_xy": [
+      1.8090325834750811,
+      0.028944951163612186
+    ]
+  },
+  {
+    "run": "submission-bypass-2",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        4.2,
+        "AVOID"
+      ],
+      [
+        23.27,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.03,
+    "goal_error_m": 0.05972834377929045,
+    "cross_track_rmse_m": 0.22953620470897448,
+    "minimum_horizontal_gap_m": 0.20022398386481086,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.007578045295374116,
+    "yaw_mae_rad": 0.0044649024843246956,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 435,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.3799180346489433,
+    "final_xy": [
+      1.8077468307935496,
+      0.02893235832937157
+    ]
+  },
+  {
+    "run": "submission-bypass-3",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.0,
+        "WAIT"
+      ],
+      [
+        4.2,
+        "AVOID"
+      ],
+      [
+        23.27,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.04,
+    "goal_error_m": 0.05614456020419471,
+    "cross_track_rmse_m": 0.22573546031418806,
+    "minimum_horizontal_gap_m": 0.19449451847274504,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.006909689480477386,
+    "yaw_mae_rad": 0.003911765135571089,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 435,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.373987659791013,
+    "final_xy": [
+      1.8104852206549946,
+      0.026466927795606793
+    ]
+  },
+  {
+    "run": "submission-bypass-4",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.07,
+        "WAIT"
+      ],
+      [
+        4.335,
+        "AVOID"
+      ],
+      [
+        23.2,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.035,
+    "goal_error_m": 0.057786645201927056,
+    "cross_track_rmse_m": 0.22185406101945354,
+    "minimum_horizontal_gap_m": 0.18924968536061443,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.007293930347467588,
+    "yaw_mae_rad": 0.004033730649891715,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 435,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.36847107569559084,
+    "final_xy": [
+      1.8093879186891693,
+      0.02788751672485823
+    ]
+  },
+  {
+    "run": "submission-bypass-5",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        3.07,
+        "WAIT"
+      ],
+      [
+        4.335,
+        "AVOID"
+      ],
+      [
+        23.27,
+        "GOAL"
+      ]
+    ],
+    "end_s": 29.045,
+    "goal_error_m": 0.055977011575493174,
+    "cross_track_rmse_m": 0.22359866406369355,
+    "minimum_horizontal_gap_m": 0.19238199434173436,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.00668872789955519,
+    "yaw_mae_rad": 0.0034431138506568863,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 435,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.37235293797685376,
+    "final_xy": [
+      1.8111121693075491,
+      0.027265469647690783
+    ]
+  },
+  {
+    "run": "submission-cross-1",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        13.935,
+        "TRACK"
+      ],
+      [
+        21.8,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.12,
+    "goal_error_m": 0.05233798035236313,
+    "cross_track_rmse_m": 0.0028197741931296166,
+    "minimum_horizontal_gap_m": 0.2774069309234619,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01503318441730521,
+    "yaw_mae_rad": 0.003348524464448393,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 376,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.0038615166601667214,
+    "final_xy": [
+      1.327740375268854,
+      0.0028628325700508594
+    ]
+  },
+  {
+    "run": "submission-cross-2",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.27,
+        "WAIT"
+      ],
+      [
+        14.0,
+        "TRACK"
+      ],
+      [
+        21.87,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.01,
+    "goal_error_m": 0.05511209108312488,
+    "cross_track_rmse_m": 0.0024412794117497577,
+    "minimum_horizontal_gap_m": 0.2847336232662201,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.013238714163428568,
+    "yaw_mae_rad": 0.003835970299657478,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 375,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004027022482144226,
+    "final_xy": [
+      1.3250118248706155,
+      0.0036936674856850762
+    ]
+  },
+  {
+    "run": "submission-cross-3",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        14.07,
+        "TRACK"
+      ],
+      [
+        21.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.06,
+    "goal_error_m": 0.05188059132651994,
+    "cross_track_rmse_m": 0.002308021605467474,
+    "minimum_horizontal_gap_m": 0.2748169004917145,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01046113417497674,
+    "yaw_mae_rad": 0.00247667218413438,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 375,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.003890127645448572,
+    "final_xy": [
+      1.3281999294330995,
+      0.0028893676909517514
+    ]
+  },
+  {
+    "run": "submission-cross-4",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.27,
+        "WAIT"
+      ],
+      [
+        14.0,
+        "TRACK"
+      ],
+      [
+        21.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.135,
+    "goal_error_m": 0.05173466647473805,
+    "cross_track_rmse_m": 0.0022631373134752554,
+    "minimum_horizontal_gap_m": 0.28422731161117554,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.014746508631953488,
+    "yaw_mae_rad": 0.003950639001834181,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 376,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.0046241320413320484,
+    "final_xy": [
+      1.3283612540672167,
+      0.0031489099291429363
+    ]
+  },
+  {
+    "run": "submission-cross-5",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.27,
+        "WAIT"
+      ],
+      [
+        14.0,
+        "TRACK"
+      ],
+      [
+        21.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.135,
+    "goal_error_m": 0.05195555641516042,
+    "cross_track_rmse_m": 0.0021427600835183355,
+    "minimum_horizontal_gap_m": 0.2846190333366394,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01294800268089845,
+    "yaw_mae_rad": 0.0033773386097003463,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 377,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.003811379506470678,
+    "final_xy": [
+      1.3281461004354067,
+      0.0032485292601421843
+    ]
+  },
+  {
+    "run": "verified-cross",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        14.07,
+        "TRACK"
+      ],
+      [
+        21.935,
+        "GOAL"
+      ]
+    ],
+    "end_s": 25.075,
+    "goal_error_m": 0.05149694449426953,
+    "cross_track_rmse_m": 0.0029826830093210143,
+    "minimum_horizontal_gap_m": 0.27489590644836426,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01133944430021987,
+    "yaw_mae_rad": 0.002939731478146265,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 376,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004438057135680959,
+    "final_xy": [
+      1.3285355567725794,
+      0.0018293101261102984
+    ]
+  },
+  {
+    "run": "verified-dark",
+    "route": "line",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        2.335,
+        "WAIT"
+      ],
+      [
+        14.0,
+        "TRACK"
+      ],
+      [
+        21.87,
+        "GOAL"
+      ]
+    ],
+    "end_s": 27.025,
+    "goal_error_m": 0.05178572225724122,
+    "cross_track_rmse_m": 0.002412913297145343,
+    "minimum_horizontal_gap_m": 0.2763773202896118,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.01143456526038693,
+    "yaw_mae_rad": 0.0032159047027251124,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 405,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.004644232151650831,
+    "final_xy": [
+      1.3283296320783482,
+      0.003454577911304985
+    ]
+  },
+  {
+    "run": "verified-rectangle",
+    "route": "rectangle",
+    "end_state": "GOAL",
+    "transitions": [
+      [
+        0.07,
+        "TRACK"
+      ],
+      [
+        22.47,
+        "GOAL"
+      ]
+    ],
+    "end_s": 41.095,
+    "goal_error_m": 0.04815924085796504,
+    "cross_track_rmse_m": 0.011406332544597187,
+    "minimum_horizontal_gap_m": 11.47338178040379,
+    "contact_timestamps": 0,
+    "pose_xy_rmse_m": 0.011641289296560548,
+    "yaw_mae_rad": 0.003378188763709713,
+    "pose_valid_fraction": 1.0,
+    "frames_logged": 616,
+    "motion_commands_in_wait_goal_fault": 0,
+    "max_lateral_offset_m": 0.5523231259285354,
+    "final_xy": [
+      0.0002633803506873023,
+      0.04815852064594967
+    ]
+  }
+]

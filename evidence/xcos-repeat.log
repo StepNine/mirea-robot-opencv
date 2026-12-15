@@ -1,0 +1,4 @@
+XCOS_OK: 800 samples, maximum v 1.072735 m/s
+
+time,v,omega,x,theta; first [0.0, 0.0, 0.0, 0.0, 0.0] last [7.99, 0.665660473403, -2.51473792293e-18, 5.34339046601, -2.82636494089e-17]
+Peak speed: 1.0727345052 m/s; max absolute speed difference from analytic two-stage step response: 3.076619823128013e-06 m/s

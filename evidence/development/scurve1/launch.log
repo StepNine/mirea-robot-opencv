@@ -1,0 +1,35 @@
+[INFO] [launch]: All log files can be found below /home/dima.guest/.ros/log/2026-12-12-04-38-04-214297-lima-ros-4443
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [4454]
+[INFO] [parameter_bridge-2]: process started with pid [4455]
+[INFO] [parameter_bridge-3]: process started with pid [4456]
+[INFO] [control.py-4]: process started with pid [4457]
+[parameter_bridge-2] [INFO] [1797068284.445948650] [camera_bridge]: Creating GZ->ROS Bridge: [/jetbot/rgb (gz.msgs.Image) -> /jetbot/rgb (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068284.448051867] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068284.449663874] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/camera_info (gz.msgs.CameraInfo) -> /jetbot/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068284.451091171] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/jetbot/odom (gz.msgs.Odometry) -> /jetbot/odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068284.451959967] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/jetbot/cmd_vel (geometry_msgs/msg/Twist) -> /jetbot/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1797068286.680813687] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[parameter_bridge-3] [INFO] [1797068304.868460388] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1797068304.868499680] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [control.py-4]: sending signal 'SIGINT' to process[control.py-4]
+[INFO] [parameter_bridge-3]: sending signal 'SIGINT' to process[parameter_bridge-3]
+[INFO] [parameter_bridge-2]: sending signal 'SIGINT' to process[parameter_bridge-2]
+[INFO] [gz-1]: sending signal 'SIGINT' to process[gz-1]
+[control.py-4] Traceback (most recent call last):
+[control.py-4]   File "/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py", line 175, in <module>
+[parameter_bridge-3] [INFO] [1797068304.871412984] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-2] [INFO] [1797068304.871591485] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[control.py-4]     node.destroy_node()
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1958, in destroy_node
+[control.py-4]     self.destroy_subscription(self._subscriptions[0])
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/node.py", line 1854, in destroy_subscription
+[control.py-4]     subscription.destroy()
+[control.py-4]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/subscription.py", line 101, in destroy
+[control.py-4]     self.handle.destroy_when_not_in_use()
+[control.py-4] KeyboardInterrupt
+[INFO] [gz-1]: process has finished cleanly [pid 4454]
+[ERROR] [control.py-4]: process has died [pid 4457, exit code -2, cmd '/tmp/jetbot-lab-1212/install/jetbot_lab/lib/jetbot_lab/control.py s_curve odom /tmp/jetbot-lab-1212/scurve1 --ros-args --params-file /tmp/launch_params_zfgd7p_c'].
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 4456]
+[INFO] [parameter_bridge-2]: process has finished cleanly [pid 4455]

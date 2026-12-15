@@ -1,0 +1,38 @@
+{
+  "run": "final-neural",
+  "route": "line",
+  "end_state": "GOAL",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      3.0,
+      "WAIT"
+    ],
+    [
+      13.335,
+      "TRACK"
+    ],
+    [
+      22.0,
+      "GOAL"
+    ]
+  ],
+  "end_s": 30.05,
+  "goal_error_m": 0.051325784937920324,
+  "cross_track_rmse_m": 0.0025841144481827416,
+  "minimum_horizontal_gap_m": 0.3190416395664215,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.019932784801474538,
+  "yaw_mae_rad": 0.004872476771574337,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 450,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.004289350403603715,
+  "final_xy": [
+    1.328748911552611,
+    0.002768055716846799
+  ]
+}

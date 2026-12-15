@@ -1,0 +1,38 @@
+{
+  "run": "submission-cross-4",
+  "route": "line",
+  "end_state": "GOAL",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      2.27,
+      "WAIT"
+    ],
+    [
+      14.0,
+      "TRACK"
+    ],
+    [
+      21.935,
+      "GOAL"
+    ]
+  ],
+  "end_s": 25.135,
+  "goal_error_m": 0.05173466647473805,
+  "cross_track_rmse_m": 0.0022631373134752554,
+  "minimum_horizontal_gap_m": 0.28422731161117554,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.014746508631953488,
+  "yaw_mae_rad": 0.003950639001834181,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 376,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.0046241320413320484,
+  "final_xy": [
+    1.3283612540672167,
+    0.0031489099291429363
+  ]
+}

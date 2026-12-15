@@ -1,0 +1,30 @@
+{
+  "run": "series-line-2",
+  "route": "line",
+  "end_state": "GOAL",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      10.2,
+      "GOAL"
+    ]
+  ],
+  "end_s": 14.11,
+  "goal_error_m": 0.051689722510147015,
+  "cross_track_rmse_m": 0.0031176358773857714,
+  "minimum_horizontal_gap_m": 11.575447296581967,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.005270002668804163,
+  "yaw_mae_rad": 0.0012123420122910652,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 211,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.004168923260138643,
+  "final_xy": [
+    1.3284101418403096,
+    0.003211533627262052
+  ]
+}

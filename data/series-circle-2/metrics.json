@@ -1,0 +1,30 @@
+{
+  "run": "series-circle-2",
+  "route": "circle",
+  "end_state": "GOAL",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      22.0,
+      "GOAL"
+    ]
+  ],
+  "end_s": 28.125,
+  "goal_error_m": 0.05590387556942596,
+  "cross_track_rmse_m": 0.012071608634287034,
+  "minimum_horizontal_gap_m": 11.730859166414072,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.011807869606261465,
+  "yaw_mae_rad": 0.003595671806988472,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 421,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.912271431956108,
+  "final_xy": [
+    -0.0526963884982279,
+    0.01866370656985657
+  ]
+}

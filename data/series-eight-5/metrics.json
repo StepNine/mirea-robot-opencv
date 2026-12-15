@@ -1,0 +1,30 @@
+{
+  "run": "series-eight-5",
+  "route": "eight",
+  "end_state": "GOAL",
+  "transitions": [
+    [
+      0.07,
+      "TRACK"
+    ],
+    [
+      28.335,
+      "GOAL"
+    ]
+  ],
+  "end_s": 34.01,
+  "goal_error_m": 0.05940497057118272,
+  "cross_track_rmse_m": 0.010899501807752834,
+  "minimum_horizontal_gap_m": 11.984778512021302,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": 0.012752654120251394,
+  "yaw_mae_rad": 0.004718356884950161,
+  "pose_valid_fraction": 1.0,
+  "frames_logged": 510,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 0.27090638121047883,
+  "final_xy": [
+    -0.04223158386714551,
+    -0.0417785094592347
+  ]
+}

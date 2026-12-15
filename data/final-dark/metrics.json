@@ -1,0 +1,26 @@
+{
+  "run": "final-dark",
+  "route": "line",
+  "end_state": "INIT",
+  "transitions": [
+    [
+      0.07,
+      "INIT"
+    ]
+  ],
+  "end_s": 25.12,
+  "goal_error_m": 1.38,
+  "cross_track_rmse_m": 9.921590581184321e-17,
+  "minimum_horizontal_gap_m": 0.5829999446868896,
+  "contact_timestamps": 0,
+  "pose_xy_rmse_m": null,
+  "yaw_mae_rad": null,
+  "pose_valid_fraction": 0.0,
+  "frames_logged": 376,
+  "motion_commands_in_wait_goal_fault": 0,
+  "max_lateral_offset_m": 1.0074088926309503e-16,
+  "final_xy": [
+    -1.1312835825920028e-20,
+    -1.0074088926309503e-16
+  ]
+}
